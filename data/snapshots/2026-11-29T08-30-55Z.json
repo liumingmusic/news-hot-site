@@ -1,0 +1,1137 @@
+{
+  "generatedAt": "2026-11-29T08:30:55.653Z",
+  "source": "60s.viki.moe",
+  "headlines": [
+    {
+      "title": "杨瀚森确诊左脚踝高位扭伤",
+      "url": "https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E7%A1%AE%E8%AF%8A%E5%B7%A6%E8%84%9A%E8%B8%9D%E9%AB%98%E4%BD%8D%E6%89%AD%E4%BC%A4",
+      "hot": 11251333,
+      "desc": "",
+      "time": null,
+      "source": "抖音",
+      "rank": 1,
+      "category": "游戏",
+      "_domain": "游戏"
+    },
+    {
+      "title": "2026成都混团世界杯今日开赛",
+      "url": "https://www.douyin.com/search/2026%E6%88%90%E9%83%BD%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B",
+      "hot": 10546190,
+      "desc": "",
+      "time": null,
+      "source": "抖音",
+      "rank": 1,
+      "category": "体育",
+      "_domain": "体育"
+    },
+    {
+      "title": "穆里尼奥称相信贝林厄姆说是点球",
+      "url": "https://www.douyin.com/search/%E7%A9%86%E9%87%8C%E5%B0%BC%E5%A5%A5%E7%A7%B0%E7%9B%B8%E4%BF%A1%E8%B4%9D%E6%9E%97%E5%8E%84%E5%A7%86%E8%AF%B4%E6%98%AF%E7%82%B9%E7%90%83",
+      "hot": 8962274,
+      "desc": "",
+      "time": null,
+      "source": "抖音",
+      "rank": 1,
+      "category": "娱乐",
+      "_domain": "娱乐"
+    },
+    {
+      "title": "三角洲应援限定动作领取攻略",
+      "url": "https://www.douyin.com/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E5%BA%94%E6%8F%B4%E9%99%90%E5%AE%9A%E5%8A%A8%E4%BD%9C%E9%A2%86%E5%8F%96%E6%94%BB%E7%95%A5",
+      "hot": 7688085,
+      "desc": "",
+      "time": null,
+      "source": "抖音",
+      "rank": 1,
+      "category": "旅游",
+      "_domain": "旅游"
+    },
+    {
+      "title": "于东来现身华为门店看新款MateX8",
+      "url": "https://www.toutiao.com/trending/7713256657270637082",
+      "hot": 7682546,
+      "desc": "",
+      "time": null,
+      "source": "今日头条",
+      "rank": 1,
+      "category": "科技",
+      "_domain": "科技"
+    },
+    {
+      "title": "厄尔尼诺",
+      "url": "https://s.weibo.com/weibo?q=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA",
+      "hot": 1079293,
+      "desc": "",
+      "time": null,
+      "source": "微博",
+      "rank": 1,
+      "category": "医疗",
+      "_domain": "医疗"
+    }
+  ],
+  "categories": {
+    "科技": [
+      {
+        "title": "于东来现身华为门店看新款MateX8",
+        "url": "https://www.toutiao.com/trending/7713256657270637082",
+        "hot": 7682546,
+        "desc": "",
+        "time": null,
+        "source": "今日头条",
+        "rank": 1,
+        "category": "科技"
+      },
+      {
+        "title": "AI解决了黎曼猜想，为什么室温超导还没被AI解决？",
+        "url": "https://www.zhihu.com/question/2107816491156517669",
+        "hot": null,
+        "desc": "",
+        "time": 1795322612000,
+        "source": "知乎",
+        "rank": 2,
+        "category": "科技"
+      },
+      {
+        "title": "新一代小米 SU7Ultra 完成工信部申报，三电机最大功率超 1100kW，该车型市场竞争力如何？",
+        "url": "https://www.zhihu.com/question/2109079990218375997",
+        "hot": null,
+        "desc": "",
+        "time": 1795623854000,
+        "source": "知乎",
+        "rank": 3,
+        "category": "科技"
+      },
+      {
+        "title": "广电要求电视不得插开机广告，小米海信海尔等电视仍有开机广告，小米回应可协助关闭，为何新规难以严格落实？",
+        "url": "https://www.zhihu.com/question/2110093786025911195",
+        "hot": null,
+        "desc": "",
+        "time": 1795865562000,
+        "source": "知乎",
+        "rank": 4,
+        "category": "科技"
+      },
+      {
+        "title": "如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？",
+        "url": "https://www.zhihu.com/question/2109260610127009780",
+        "hot": null,
+        "desc": "",
+        "time": 1795666917000,
+        "source": "知乎",
+        "rank": 5,
+        "category": "科技"
+      },
+      {
+        "title": "网约车司机跨37公里送还乘客遗落手机索要100元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？",
+        "url": "https://www.zhihu.com/question/2110161846539907822",
+        "hot": null,
+        "desc": "",
+        "time": 1795881789000,
+        "source": "知乎",
+        "rank": 6,
+        "category": "科技"
+      }
+    ],
+    "人工智能": [
+      {
+        "title": "Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？",
+        "url": "https://www.zhihu.com/question/2110068220581212652",
+        "hot": null,
+        "desc": "",
+        "time": 1795859466000,
+        "source": "知乎",
+        "rank": 1,
+        "category": "人工智能"
+      },
+      {
+        "title": "江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？",
+        "url": "https://www.zhihu.com/question/2109645395240431801",
+        "hot": null,
+        "desc": "",
+        "time": 1795758657000,
+        "source": "知乎",
+        "rank": 2,
+        "category": "人工智能"
+      },
+      {
+        "title": "如何评价Claude被发现会在机器学习相关任务中隐蔽执行破坏性操作？",
+        "url": "https://www.zhihu.com/question/2109712117280593652",
+        "hot": null,
+        "desc": "",
+        "time": 1795774565000,
+        "source": "知乎",
+        "rank": 3,
+        "category": "人工智能"
+      },
+      {
+        "title": "AI解决了黎曼猜想，为什么室温超导还没被AI解决？",
+        "url": "https://www.zhihu.com/question/2107816491156517669",
+        "hot": null,
+        "desc": "",
+        "time": 1795322612000,
+        "source": "知乎",
+        "rank": 4,
+        "category": "人工智能"
+      },
+      {
+        "title": "如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？",
+        "url": "https://www.zhihu.com/question/2109260610127009780",
+        "hot": null,
+        "desc": "",
+        "time": 1795666917000,
+        "source": "知乎",
+        "rank": 5,
+        "category": "人工智能"
+      },
+      {
+        "title": "成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？",
+        "url": "https://www.zhihu.com/question/2108257345096659165",
+        "hot": null,
+        "desc": "",
+        "time": 1795427720000,
+        "source": "知乎",
+        "rank": 6,
+        "category": "人工智能"
+      }
+    ],
+    "人文": [
+      {
+        "title": "江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？",
+        "url": "https://www.zhihu.com/question/2109645395240431801",
+        "hot": null,
+        "desc": "",
+        "time": 1795758657000,
+        "source": "知乎",
+        "rank": 1,
+        "category": "人文"
+      },
+      {
+        "title": "肯德基为什么总想下架吮指原味鸡？",
+        "url": "https://www.zhihu.com/question/40153529",
+        "hot": null,
+        "desc": "",
+        "time": 1454657034000,
+        "source": "知乎",
+        "rank": 2,
+        "category": "人文"
+      },
+      {
+        "title": "网约车司机跨37公里送还乘客遗落手机索要100元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？",
+        "url": "https://www.zhihu.com/question/2110161846539907822",
+        "hot": null,
+        "desc": "",
+        "time": 1795881789000,
+        "source": "知乎",
+        "rank": 3,
+        "category": "人文"
+      },
+      {
+        "title": "成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？",
+        "url": "https://www.zhihu.com/question/2108257345096659165",
+        "hot": null,
+        "desc": "",
+        "time": 1795427720000,
+        "source": "知乎",
+        "rank": 4,
+        "category": "人文"
+      },
+      {
+        "title": "如何看待长城汽车魏建军称销量排名下滑原因是内卷、资本裹挟、财务造假，排第九内心坦然，他们都睡不着觉？",
+        "url": "https://www.zhihu.com/question/2110111503013646948",
+        "hot": null,
+        "desc": "",
+        "time": 1795869786000,
+        "source": "知乎",
+        "rank": 5,
+        "category": "人文"
+      },
+      {
+        "title": "如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？",
+        "url": "https://www.zhihu.com/question/2109260610127009780",
+        "hot": null,
+        "desc": "",
+        "time": 1795666917000,
+        "source": "知乎",
+        "rank": 6,
+        "category": "人文"
+      }
+    ],
+    "社会": [
+      {
+        "title": "青稚被球踢了",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%A2%AB%E7%90%83%E8%B8%A2%E4%BA%86",
+        "hot": 788593,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 1,
+        "category": "社会"
+      },
+      {
+        "title": "女主播直播iPhoneDuo内屏漏液迅速扩大",
+        "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E4%B8%BB%E6%92%AD%E7%9B%B4%E6%92%ADiPhoneDuo%E5%86%85%E5%B1%8F%E6%BC%8F%E6%B6%B2%E8%BF%85%E9%80%9F%E6%89%A9%E5%A4%A7",
+        "hot": 246070,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 2,
+        "category": "社会"
+      },
+      {
+        "title": "两京十五日太子回宫",
+        "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%A4%AA%E5%AD%90%E5%9B%9E%E5%AE%AB",
+        "hot": 246011,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 3,
+        "category": "社会"
+      },
+      {
+        "title": "木薯 中毒",
+        "url": "https://s.weibo.com/weibo?q=%E6%9C%A8%E8%96%AF%20%E4%B8%AD%E6%AF%92",
+        "hot": 245559,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 4,
+        "category": "社会"
+      },
+      {
+        "title": "国考难度",
+        "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E9%9A%BE%E5%BA%A6",
+        "hot": 245088,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 5,
+        "category": "社会"
+      },
+      {
+        "title": "老板让我和分酒器滚出去",
+        "url": "https://s.weibo.com/weibo?q=%E8%80%81%E6%9D%BF%E8%AE%A9%E6%88%91%E5%92%8C%E5%88%86%E9%85%92%E5%99%A8%E6%BB%9A%E5%87%BA%E5%8E%BB",
+        "hot": 244016,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 6,
+        "category": "社会"
+      },
+      {
+        "title": "你有多久没做真实的自己了",
+        "url": "https://s.weibo.com/weibo?q=%E4%BD%A0%E6%9C%89%E5%A4%9A%E4%B9%85%E6%B2%A1%E5%81%9A%E7%9C%9F%E5%AE%9E%E7%9A%84%E8%87%AA%E5%B7%B1%E4%BA%86",
+        "hot": 243760,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 7,
+        "category": "社会"
+      },
+      {
+        "title": "鸠山由纪夫为日本侵略历史道歉",
+        "url": "https://s.weibo.com/weibo?q=%E9%B8%A0%E5%B1%B1%E7%94%B1%E7%BA%AA%E5%A4%AB%E4%B8%BA%E6%97%A5%E6%9C%AC%E4%BE%B5%E7%95%A5%E5%8E%86%E5%8F%B2%E9%81%93%E6%AD%89",
+        "hot": 243283,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 8,
+        "category": "社会"
+      },
+      {
+        "title": "肖战十日终焉全新预告",
+        "url": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E5%8D%81%E6%97%A5%E7%BB%88%E7%84%89%E5%85%A8%E6%96%B0%E9%A2%84%E5%91%8A",
+        "hot": 242139,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 9,
+        "category": "社会"
+      },
+      {
+        "title": "青稚qz直播睡着变成qzzzzzz",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9Aqz%E7%9B%B4%E6%92%AD%E7%9D%A1%E7%9D%80%E5%8F%98%E6%88%90qzzzzzz",
+        "hot": 242057,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 10,
+        "category": "社会"
+      },
+      {
+        "title": "美国网友开三蹦子接娃被围观",
+        "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E7%BD%91%E5%8F%8B%E5%BC%80%E4%B8%89%E8%B9%A6%E5%AD%90%E6%8E%A5%E5%A8%83%E8%A2%AB%E5%9B%B4%E8%A7%82",
+        "hot": 241913,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 11,
+        "category": "社会"
+      },
+      {
+        "title": "国考明确打击公考围岗",
+        "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E6%98%8E%E7%A1%AE%E6%89%93%E5%87%BB%E5%85%AC%E8%80%83%E5%9B%B4%E5%B2%97",
+        "hot": 241082,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 12,
+        "category": "社会"
+      }
+    ],
+    "教育": [
+      {
+        "title": "肯德基为什么总想下架吮指原味鸡？",
+        "url": "https://www.zhihu.com/question/40153529",
+        "hot": null,
+        "desc": "",
+        "time": 1454657034000,
+        "source": "知乎",
+        "rank": 1,
+        "category": "教育"
+      },
+      {
+        "title": "如何看待长城汽车魏建军称销量排名下滑原因是内卷、资本裹挟、财务造假，排第九内心坦然，他们都睡不着觉？",
+        "url": "https://www.zhihu.com/question/2110111503013646948",
+        "hot": null,
+        "desc": "",
+        "time": 1795869786000,
+        "source": "知乎",
+        "rank": 2,
+        "category": "教育"
+      },
+      {
+        "title": "江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？",
+        "url": "https://www.zhihu.com/question/2109645395240431801",
+        "hot": null,
+        "desc": "",
+        "time": 1795758657000,
+        "source": "知乎",
+        "rank": 3,
+        "category": "教育"
+      },
+      {
+        "title": "成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？",
+        "url": "https://www.zhihu.com/question/2108257345096659165",
+        "hot": null,
+        "desc": "",
+        "time": 1795427720000,
+        "source": "知乎",
+        "rank": 4,
+        "category": "教育"
+      },
+      {
+        "title": "如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？",
+        "url": "https://www.zhihu.com/question/2109260610127009780",
+        "hot": null,
+        "desc": "",
+        "time": 1795666917000,
+        "source": "知乎",
+        "rank": 5,
+        "category": "教育"
+      },
+      {
+        "title": "成都七中停课 4 天邀请 12 个行业从业者进校园分享，这类生涯教育模式实际帮助有多大？",
+        "url": "https://www.zhihu.com/question/2110148288406201360",
+        "hot": null,
+        "desc": "",
+        "time": 1795878556000,
+        "source": "知乎",
+        "rank": 6,
+        "category": "教育"
+      }
+    ],
+    "娱乐": [
+      {
+        "title": "穆里尼奥称相信贝林厄姆说是点球",
+        "url": "https://www.douyin.com/search/%E7%A9%86%E9%87%8C%E5%B0%BC%E5%A5%A5%E7%A7%B0%E7%9B%B8%E4%BF%A1%E8%B4%9D%E6%9E%97%E5%8E%84%E5%A7%86%E8%AF%B4%E6%98%AF%E7%82%B9%E7%90%83",
+        "hot": 8962274,
+        "desc": "",
+        "time": null,
+        "source": "抖音",
+        "rank": 1,
+        "category": "娱乐"
+      },
+      {
+        "title": "谁不想接姜月初飞升事业运",
+        "url": "https://www.douyin.com/search/%E8%B0%81%E4%B8%8D%E6%83%B3%E6%8E%A5%E5%A7%9C%E6%9C%88%E5%88%9D%E9%A3%9E%E5%8D%87%E4%BA%8B%E4%B8%9A%E8%BF%90",
+        "hot": 7760635,
+        "desc": "",
+        "time": null,
+        "source": "抖音",
+        "rank": 2,
+        "category": "娱乐"
+      },
+      {
+        "title": "跟着恩利逛吃沈阳找回童年记忆",
+        "url": "https://www.douyin.com/search/%E8%B7%9F%E7%9D%80%E6%81%A9%E5%88%A9%E9%80%9B%E5%90%83%E6%B2%88%E9%98%B3%E6%89%BE%E5%9B%9E%E7%AB%A5%E5%B9%B4%E8%AE%B0%E5%BF%86",
+        "hot": 7733462,
+        "desc": "",
+        "time": null,
+        "source": "抖音",
+        "rank": 3,
+        "category": "娱乐"
+      },
+      {
+        "title": "你看世间朗朗有光照",
+        "url": "https://www.douyin.com/search/%E4%BD%A0%E7%9C%8B%E4%B8%96%E9%97%B4%E6%9C%97%E6%9C%97%E6%9C%89%E5%85%89%E7%85%A7",
+        "hot": 7709248,
+        "desc": "",
+        "time": null,
+        "source": "抖音",
+        "rank": 4,
+        "category": "娱乐"
+      },
+      {
+        "title": "青稚被球踢了",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%A2%AB%E7%90%83%E8%B8%A2%E4%BA%86",
+        "hot": 788593,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 5,
+        "category": "娱乐"
+      },
+      {
+        "title": "暖冬",
+        "url": "https://s.weibo.com/weibo?q=%E6%9A%96%E5%86%AC",
+        "hot": 443713,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 6,
+        "category": "娱乐"
+      },
+      {
+        "title": "黄景瑜797万点赞神图",
+        "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E6%99%AF%E7%91%9C797%E4%B8%87%E7%82%B9%E8%B5%9E%E7%A5%9E%E5%9B%BE",
+        "hot": 404074,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 7,
+        "category": "娱乐"
+      }
+    ],
+    "医疗": [
+      {
+        "title": "厄尔尼诺",
+        "url": "https://s.weibo.com/weibo?q=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA",
+        "hot": 1079293,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 1,
+        "category": "医疗"
+      },
+      {
+        "title": "青稚被球踢了",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%A2%AB%E7%90%83%E8%B8%A2%E4%BA%86",
+        "hot": 788593,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 2,
+        "category": "医疗"
+      },
+      {
+        "title": "我国成功发射一箭四星",
+        "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F",
+        "hot": 656760,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 3,
+        "category": "医疗"
+      },
+      {
+        "title": "张晚意邀请马思纯上后会友期",
+        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%99%9A%E6%84%8F%E9%82%80%E8%AF%B7%E9%A9%AC%E6%80%9D%E7%BA%AF%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F",
+        "hot": 634794,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 4,
+        "category": "医疗"
+      },
+      {
+        "title": "暖冬",
+        "url": "https://s.weibo.com/weibo?q=%E6%9A%96%E5%86%AC",
+        "hot": 443713,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 5,
+        "category": "医疗"
+      },
+      {
+        "title": "江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？",
+        "url": "https://www.zhihu.com/question/2109645395240431801",
+        "hot": null,
+        "desc": "",
+        "time": 1795758657000,
+        "source": "知乎",
+        "rank": 6,
+        "category": "医疗"
+      }
+    ],
+    "财经": [
+      {
+        "title": "厄尔尼诺",
+        "url": "https://s.weibo.com/weibo?q=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA",
+        "hot": 1079293,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 1,
+        "category": "财经"
+      },
+      {
+        "title": "青稚被球踢了",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%A2%AB%E7%90%83%E8%B8%A2%E4%BA%86",
+        "hot": 788593,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 2,
+        "category": "财经"
+      },
+      {
+        "title": "我国成功发射一箭四星",
+        "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F",
+        "hot": 656760,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 3,
+        "category": "财经"
+      },
+      {
+        "title": "张晚意邀请马思纯上后会友期",
+        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%99%9A%E6%84%8F%E9%82%80%E8%AF%B7%E9%A9%AC%E6%80%9D%E7%BA%AF%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F",
+        "hot": 634794,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 4,
+        "category": "财经"
+      },
+      {
+        "title": "暖冬",
+        "url": "https://s.weibo.com/weibo?q=%E6%9A%96%E5%86%AC",
+        "hot": 443713,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 5,
+        "category": "财经"
+      },
+      {
+        "title": "A股明起实施重要调整",
+        "url": "https://s.weibo.com/weibo?q=A%E8%82%A1%E6%98%8E%E8%B5%B7%E5%AE%9E%E6%96%BD%E9%87%8D%E8%A6%81%E8%B0%83%E6%95%B4",
+        "hot": 240808,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 6,
+        "category": "财经"
+      }
+    ],
+    "体育": [
+      {
+        "title": "2026成都混团世界杯今日开赛",
+        "url": "https://www.douyin.com/search/2026%E6%88%90%E9%83%BD%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B",
+        "hot": 10546190,
+        "desc": "",
+        "time": null,
+        "source": "抖音",
+        "rank": 1,
+        "category": "体育"
+      },
+      {
+        "title": "厄尔尼诺",
+        "url": "https://s.weibo.com/weibo?q=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA",
+        "hot": 1079293,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 2,
+        "category": "体育"
+      },
+      {
+        "title": "青稚被球踢了",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%A2%AB%E7%90%83%E8%B8%A2%E4%BA%86",
+        "hot": 788593,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 3,
+        "category": "体育"
+      },
+      {
+        "title": "我国成功发射一箭四星",
+        "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F",
+        "hot": 656760,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 4,
+        "category": "体育"
+      },
+      {
+        "title": "张晚意邀请马思纯上后会友期",
+        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%99%9A%E6%84%8F%E9%82%80%E8%AF%B7%E9%A9%AC%E6%80%9D%E7%BA%AF%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F",
+        "hot": 634794,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 5,
+        "category": "体育"
+      },
+      {
+        "title": "暖冬",
+        "url": "https://s.weibo.com/weibo?q=%E6%9A%96%E5%86%AC",
+        "hot": 443713,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 6,
+        "category": "体育"
+      }
+    ],
+    "游戏": [
+      {
+        "title": "杨瀚森确诊左脚踝高位扭伤",
+        "url": "https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E7%A1%AE%E8%AF%8A%E5%B7%A6%E8%84%9A%E8%B8%9D%E9%AB%98%E4%BD%8D%E6%89%AD%E4%BC%A4",
+        "hot": 11251333,
+        "desc": "",
+        "time": null,
+        "source": "抖音",
+        "rank": 1,
+        "category": "游戏"
+      },
+      {
+        "title": "火箭131:93大胜76人",
+        "url": "https://www.douyin.com/search/%E7%81%AB%E7%AE%AD131%3A93%E5%A4%A7%E8%83%9C76%E4%BA%BA",
+        "hot": 11196957,
+        "desc": "",
+        "time": null,
+        "source": "抖音",
+        "rank": 2,
+        "category": "游戏"
+      },
+      {
+        "title": "高交会意向成交额超1750亿元",
+        "url": "https://www.douyin.com/search/%E9%AB%98%E4%BA%A4%E4%BC%9A%E6%84%8F%E5%90%91%E6%88%90%E4%BA%A4%E9%A2%9D%E8%B6%851750%E4%BA%BF%E5%85%83",
+        "hot": 11138182,
+        "desc": "",
+        "time": null,
+        "source": "抖音",
+        "rank": 3,
+        "category": "游戏"
+      },
+      {
+        "title": "曼联主场0:4不敌布伦特福德",
+        "url": "https://www.douyin.com/search/%E6%9B%BC%E8%81%94%E4%B8%BB%E5%9C%BA0%3A4%E4%B8%8D%E6%95%8C%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7",
+        "hot": 11132240,
+        "desc": "",
+        "time": null,
+        "source": "抖音",
+        "rank": 4,
+        "category": "游戏"
+      },
+      {
+        "title": "2026成都混团世界杯今日开赛",
+        "url": "https://www.douyin.com/search/2026%E6%88%90%E9%83%BD%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B",
+        "hot": 10546190,
+        "desc": "",
+        "time": null,
+        "source": "抖音",
+        "rank": 5,
+        "category": "游戏"
+      },
+      {
+        "title": "比玩捏捏更过瘾的是自己做捏捏",
+        "url": "https://www.douyin.com/search/%E6%AF%94%E7%8E%A9%E6%8D%8F%E6%8D%8F%E6%9B%B4%E8%BF%87%E7%98%BE%E7%9A%84%E6%98%AF%E8%87%AA%E5%B7%B1%E5%81%9A%E6%8D%8F%E6%8D%8F",
+        "hot": 10543972,
+        "desc": "",
+        "time": null,
+        "source": "抖音",
+        "rank": 6,
+        "category": "游戏"
+      }
+    ],
+    "汽车": [
+      {
+        "title": "厄尔尼诺",
+        "url": "https://s.weibo.com/weibo?q=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA",
+        "hot": 1079293,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 1,
+        "category": "汽车"
+      },
+      {
+        "title": "青稚被球踢了",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%A2%AB%E7%90%83%E8%B8%A2%E4%BA%86",
+        "hot": 788593,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 2,
+        "category": "汽车"
+      },
+      {
+        "title": "我国成功发射一箭四星",
+        "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F",
+        "hot": 656760,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 3,
+        "category": "汽车"
+      },
+      {
+        "title": "张晚意邀请马思纯上后会友期",
+        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%99%9A%E6%84%8F%E9%82%80%E8%AF%B7%E9%A9%AC%E6%80%9D%E7%BA%AF%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F",
+        "hot": 634794,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 4,
+        "category": "汽车"
+      },
+      {
+        "title": "暖冬",
+        "url": "https://s.weibo.com/weibo?q=%E6%9A%96%E5%86%AC",
+        "hot": 443713,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 5,
+        "category": "汽车"
+      },
+      {
+        "title": "国考多岗位无人报名",
+        "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D",
+        "hot": 443191,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 6,
+        "category": "汽车"
+      }
+    ],
+    "美食": [
+      {
+        "title": "厄尔尼诺",
+        "url": "https://s.weibo.com/weibo?q=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA",
+        "hot": 1079293,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 1,
+        "category": "美食"
+      },
+      {
+        "title": "青稚被球踢了",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%A2%AB%E7%90%83%E8%B8%A2%E4%BA%86",
+        "hot": 788593,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 2,
+        "category": "美食"
+      },
+      {
+        "title": "我国成功发射一箭四星",
+        "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F",
+        "hot": 656760,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 3,
+        "category": "美食"
+      },
+      {
+        "title": "张晚意邀请马思纯上后会友期",
+        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%99%9A%E6%84%8F%E9%82%80%E8%AF%B7%E9%A9%AC%E6%80%9D%E7%BA%AF%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F",
+        "hot": 634794,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 4,
+        "category": "美食"
+      },
+      {
+        "title": "暖冬",
+        "url": "https://s.weibo.com/weibo?q=%E6%9A%96%E5%86%AC",
+        "hot": 443713,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 5,
+        "category": "美食"
+      },
+      {
+        "title": "国考多岗位无人报名",
+        "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D",
+        "hot": 443191,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 6,
+        "category": "美食"
+      }
+    ],
+    "旅游": [
+      {
+        "title": "三角洲应援限定动作领取攻略",
+        "url": "https://www.douyin.com/search/%E4%B8%89%E8%A7%92%E6%B4%B2%E5%BA%94%E6%8F%B4%E9%99%90%E5%AE%9A%E5%8A%A8%E4%BD%9C%E9%A2%86%E5%8F%96%E6%94%BB%E7%95%A5",
+        "hot": 7688085,
+        "desc": "",
+        "time": null,
+        "source": "抖音",
+        "rank": 1,
+        "category": "旅游"
+      },
+      {
+        "title": "厄尔尼诺",
+        "url": "https://s.weibo.com/weibo?q=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA",
+        "hot": 1079293,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 2,
+        "category": "旅游"
+      },
+      {
+        "title": "青稚被球踢了",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%A2%AB%E7%90%83%E8%B8%A2%E4%BA%86",
+        "hot": 788593,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 3,
+        "category": "旅游"
+      },
+      {
+        "title": "我国成功发射一箭四星",
+        "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F",
+        "hot": 656760,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 4,
+        "category": "旅游"
+      },
+      {
+        "title": "张晚意邀请马思纯上后会友期",
+        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%99%9A%E6%84%8F%E9%82%80%E8%AF%B7%E9%A9%AC%E6%80%9D%E7%BA%AF%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F",
+        "hot": 634794,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 5,
+        "category": "旅游"
+      },
+      {
+        "title": "暖冬",
+        "url": "https://s.weibo.com/weibo?q=%E6%9A%96%E5%86%AC",
+        "hot": 443713,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 6,
+        "category": "旅游"
+      }
+    ],
+    "军事": [
+      {
+        "title": "厄尔尼诺",
+        "url": "https://s.weibo.com/weibo?q=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA",
+        "hot": 1079293,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 1,
+        "category": "军事"
+      },
+      {
+        "title": "青稚被球踢了",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%A2%AB%E7%90%83%E8%B8%A2%E4%BA%86",
+        "hot": 788593,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 2,
+        "category": "军事"
+      },
+      {
+        "title": "我国成功发射一箭四星",
+        "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F",
+        "hot": 656760,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 3,
+        "category": "军事"
+      },
+      {
+        "title": "张晚意邀请马思纯上后会友期",
+        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%99%9A%E6%84%8F%E9%82%80%E8%AF%B7%E9%A9%AC%E6%80%9D%E7%BA%AF%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F",
+        "hot": 634794,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 4,
+        "category": "军事"
+      },
+      {
+        "title": "暖冬",
+        "url": "https://s.weibo.com/weibo?q=%E6%9A%96%E5%86%AC",
+        "hot": 443713,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 5,
+        "category": "军事"
+      },
+      {
+        "title": "国考多岗位无人报名",
+        "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D",
+        "hot": 443191,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 6,
+        "category": "军事"
+      }
+    ],
+    "国际": [
+      {
+        "title": "厄尔尼诺",
+        "url": "https://s.weibo.com/weibo?q=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA",
+        "hot": 1079293,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 1,
+        "category": "国际"
+      },
+      {
+        "title": "青稚被球踢了",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%A2%AB%E7%90%83%E8%B8%A2%E4%BA%86",
+        "hot": 788593,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 2,
+        "category": "国际"
+      },
+      {
+        "title": "我国成功发射一箭四星",
+        "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F",
+        "hot": 656760,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 3,
+        "category": "国际"
+      },
+      {
+        "title": "张晚意邀请马思纯上后会友期",
+        "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%99%9A%E6%84%8F%E9%82%80%E8%AF%B7%E9%A9%AC%E6%80%9D%E7%BA%AF%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F",
+        "hot": 634794,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 4,
+        "category": "国际"
+      },
+      {
+        "title": "美国网友开三蹦子接娃被围观",
+        "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E7%BD%91%E5%8F%8B%E5%BC%80%E4%B8%89%E8%B9%A6%E5%AD%90%E6%8E%A5%E5%A8%83%E8%A2%AB%E5%9B%B4%E8%A7%82",
+        "hot": 241913,
+        "desc": "",
+        "time": null,
+        "source": "微博",
+        "rank": 5,
+        "category": "国际"
+      },
+      {
+        "title": "国际乒联主席：中国球迷是发展关键",
+        "url": "https://www.toutiao.com/trending/7713424744628044338",
+        "hot": 104241,
+        "desc": "",
+        "time": null,
+        "source": "今日头条",
+        "rank": 6,
+        "category": "国际"
+      }
+    ],
+    "文化": [
+      {
+        "title": "网约车司机跨37公里送还乘客遗落手机索要100元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？",
+        "url": "https://www.zhihu.com/question/2110161846539907822",
+        "hot": null,
+        "desc": "",
+        "time": 1795881789000,
+        "source": "知乎",
+        "rank": 1,
+        "category": "文化"
+      },
+      {
+        "title": "肯德基为什么总想下架吮指原味鸡？",
+        "url": "https://www.zhihu.com/question/40153529",
+        "hot": null,
+        "desc": "",
+        "time": 1454657034000,
+        "source": "知乎",
+        "rank": 2,
+        "category": "文化"
+      },
+      {
+        "title": "江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？",
+        "url": "https://www.zhihu.com/question/2109645395240431801",
+        "hot": null,
+        "desc": "",
+        "time": 1795758657000,
+        "source": "知乎",
+        "rank": 3,
+        "category": "文化"
+      },
+      {
+        "title": "如何看待长城汽车魏建军称销量排名下滑原因是内卷、资本裹挟、财务造假，排第九内心坦然，他们都睡不着觉？",
+        "url": "https://www.zhihu.com/question/2110111503013646948",
+        "hot": null,
+        "desc": "",
+        "time": 1795869786000,
+        "source": "知乎",
+        "rank": 4,
+        "category": "文化"
+      },
+      {
+        "title": "成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？",
+        "url": "https://www.zhihu.com/question/2108257345096659165",
+        "hot": null,
+        "desc": "",
+        "time": 1795427720000,
+        "source": "知乎",
+        "rank": 5,
+        "category": "文化"
+      },
+      {
+        "title": "如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？",
+        "url": "https://www.zhihu.com/question/2109260610127009780",
+        "hot": null,
+        "desc": "",
+        "time": 1795666917000,
+        "source": "知乎",
+        "rank": 6,
+        "category": "文化"
+      }
+    ]
+  },
+  "total": 103
+}
